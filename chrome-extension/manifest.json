@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Send to E-Dustries Yoink",
+  "version": "1.0",
+  "description": "Right-click a page, link or video and send it to Yoink on this PC. Talks to nothing else.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxJWlxk0gUAvB4YA+P1py0Lrke5BIQc3LOuDNMSqHsfEiNdDVZ0mWbSoejxNEaHPQ3Jff5VtPgW/oquvbzCFjb/gePgZrnIO0Mn7txo1hTKeB3TFQgwNmKM456L0CIh9/Phkx5HsbYbXub+RA1hL0vgZz9lRM2PUK22MQ5SvGqnfsv83mLGmSCiriraFgrViix3H39sqKpWB+ZuKyhG3MGBGP2ek98yMBgBf54ODkoyHBouJkyzDuWx1KFkzPAS1be7MBIc3sdoSypCi0MW8/RNyenJTdz9OCJO02eOrdQ/te9HCcsH+TAP0uD9PQW6s34M4HmmFUH/V5gRGP2SKcqwIDAQAB",
+  "permissions": ["contextMenus", "nativeMessaging"],
+  "background": { "service_worker": "background.js" },
+  "icons": { "128": "icon128.png" }
+}

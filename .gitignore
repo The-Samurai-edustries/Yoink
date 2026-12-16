@@ -1,0 +1,8 @@
+app/
+bin/
+obj/
+release/
+settings.json
+chrome-host.json
+*.log
+.yoink-staging/
